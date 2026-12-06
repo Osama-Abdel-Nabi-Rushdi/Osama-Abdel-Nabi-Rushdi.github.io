@@ -34,6 +34,7 @@ const I18N = {
     btnCase: "Details & Architecture",
     btnRepo: "GitHub",
     btnExtra: "Admin Repo",
+    btnRelease: "Download Release",
     privateCompany: "Company Production (Private Repo)",
     pendingShotsBadge: "Awaiting Device Screenshots",
     realShotsBadge: "Real App Screenshots",
@@ -89,6 +90,7 @@ const I18N = {
     btnCase: "التفاصيل والمعمارية",
     btnRepo: "GitHub",
     btnExtra: "كود لوحة التحكم",
+    btnRelease: "تحميل التطبيق (Release)",
     privateCompany: "مشروع شركة خاص (Private Repo)",
     pendingShotsBadge: "بانتظار لقطات الشاشة",
     realShotsBadge: "لقطات حقيقية من التطبيق",
@@ -128,6 +130,8 @@ const PROJECTS = [
     ],
     windowTitle: "bay3ah.exe — v1.0.21",
     repo: "https://github.com/Osama-Abdel-Nabi-Rushdi/clothes_erp",
+    releaseUrl: "https://github.com/Osama-Abdel-Nabi-Rushdi/clothes_erp/releases/download/v1.0.21/Bay3ah-ERP-v1.0.21-Windows.zip",
+    releaseLabel: { en: "Download Windows (v1.0.21)", ar: "تحميل نسخة ويندوز (v1.0.21)" },
     platform: { en: "Flutter • Windows Desktop & Mobile", ar: "Flutter • ويندوز وموبايل" },
     stat: { en: "581 Tests • 444 Files", ar: "581 اختبار • 444 ملف" },
     title: {
@@ -215,6 +219,8 @@ const PROJECTS = [
     categories: ["production", "flutter"],
     visualType: "desktop-real",
     isPrivate: true,
+    releaseUrl: "https://github.com/Osama-Abdel-Nabi-Rushdi/app-releases/releases/download/v1.0/Al-Alameya-Maintenance-v1.0.apk",
+    releaseLabel: { en: "Download Customer APK", ar: "تحميل تطبيق العميل (APK)" },
     windowTitle: "Alalameya Operations Cockpit + Customer & Technician Apps",
     realGallery: [
       "assets/projects/real/alameya/01_cockpit.png",
@@ -306,6 +312,9 @@ const PROJECTS = [
     id: "furnitchi",
     categories: ["production", "flutter"],
     visualType: "phones-real",
+    isPrivate: true,
+    releaseUrl: "https://github.com/Osama-Abdel-Nabi-Rushdi/app-releases/releases/download/v1.0/Furnitchi-Customer-v1.0.apk",
+    releaseLabel: { en: "Download APK", ar: "تحميل التطبيق (APK)" },
     realGallery: [
       "assets/projects/real/furnitchi/01_home.png",
       "assets/projects/real/furnitchi/03_product_detail.png",
@@ -314,8 +323,6 @@ const PROJECTS = [
       "assets/projects/real/furnitchi/04_cart.png",
       "assets/projects/real/furnitchi/05_favorites.png",
     ],
-    repo: "https://github.com/Osama-Abdel-Nabi-Rushdi/furnitchi-app",
-    extraRepo: "https://github.com/Osama-Abdel-Nabi-Rushdi/furnitchi_admin",
     platform: { en: "Flutter • Customer App + Admin Portal", ar: "Flutter • تطبيق عملاء + لوحة تحكم" },
     stat: { en: "272 Dart Files", ar: "272 ملف Dart" },
     title: {
@@ -392,7 +399,8 @@ const PROJECTS = [
     categories: ["android"],
     visualType: "spec",
     specHeader: "Care Call App • 367 Kotlin/Java files",
-    repo: "https://github.com/Osama-Abdel-Nabi-Rushdi/Care-Call-App",
+    releaseUrl: "https://github.com/Osama-Abdel-Nabi-Rushdi/app-releases/releases/download/v1.0/Care-Call-App-v1.0.apk",
+    releaseLabel: { en: "Download APK", ar: "تحميل التطبيق (APK)" },
     platform: { en: "Native Android • Kotlin", ar: "Android أصلي • Kotlin" },
     stat: { en: "367 Files • 45 Layouts", ar: "367 ملف • 45 شاشة" },
     title: {
@@ -434,6 +442,8 @@ const PROJECTS = [
     visualType: "spec",
     specHeader: "mafazaa-org/Ainaa-android • 125 Kotlin files",
     repo: "https://github.com/mafazaa-org/Ainaa-android",
+    releaseUrl: "https://github.com/mafazaa-org/Ainaa-android/releases/latest",
+    releaseLabel: { en: "Download Release", ar: "تحميل الإصدار (Release)" },
     platform: { en: "Native Android • Jetpack Compose", ar: "Android • Jetpack Compose" },
     stat: { en: "Open Source • 12 Commits", ar: "مفتوح المصدر • 12 Commit" },
     title: {
@@ -555,7 +565,8 @@ const PROJECTS = [
     categories: ["flutter"],
     visualType: "spec",
     specHeader: "Weather-App-DEPI • Riverpod 2.6",
-    repo: "https://github.com/Osama-Abdel-Nabi-Rushdi/Weatherly-Flutter",
+    releaseUrl: "https://github.com/Osama-Abdel-Nabi-Rushdi/app-releases/releases/download/v1.0/Weatherly-v1.0-release.apk",
+    releaseLabel: { en: "Download APK", ar: "تحميل التطبيق (APK)" },
     platform: { en: "Flutter • DEPI Graduation", ar: "Flutter • مشروع تخرج DEPI" },
     stat: { en: "Riverpod • 39 Files", ar: "Riverpod • 39 ملف" },
     title: {

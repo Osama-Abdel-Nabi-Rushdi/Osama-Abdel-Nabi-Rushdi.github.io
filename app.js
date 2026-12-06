@@ -128,9 +128,11 @@
         if (p.extraRepo) {
           repoButtons += `<a class="btn btn-secondary btn-sm" href="${p.extraRepo}" target="_blank" rel="noopener">${dict.btnExtra} ↗</a>`;
         }
-        if (p.downloadUrl) {
-          const dlText = (p.downloadLabel && p.downloadLabel[lang]) || dict.btnDownload;
-          repoButtons += `<a class="btn btn-secondary btn-sm" href="${p.downloadUrl}" target="_blank" rel="noopener">↓ ${dlText}</a>`;
+        const relUrl = p.releaseUrl || p.downloadUrl;
+        if (relUrl) {
+          const relObj = p.releaseLabel || p.downloadLabel;
+          const dlText = (relObj && relObj[lang]) || dict.btnRelease || dict.btnDownload;
+          repoButtons += `<a class="btn btn-secondary btn-sm" href="${relUrl}" target="_blank" rel="noopener">↓ ${dlText}</a>`;
         }
 
         return `
@@ -247,9 +249,11 @@
     if (p.extraRepo) {
       repoButtons += `<a class="btn btn-secondary btn-sm" href="${p.extraRepo}" target="_blank" rel="noopener">${dict.btnExtra} ↗</a>`;
     }
-    if (p.downloadUrl) {
-      const dlText = (p.downloadLabel && p.downloadLabel[lang]) || dict.btnDownload;
-      repoButtons += `<a class="btn btn-secondary btn-sm" href="${p.downloadUrl}" target="_blank" rel="noopener">↓ ${dlText}</a>`;
+    const relUrl = p.releaseUrl || p.downloadUrl;
+    if (relUrl) {
+      const relObj = p.releaseLabel || p.downloadLabel;
+      const dlText = (relObj && relObj[lang]) || dict.btnRelease || dict.btnDownload;
+      repoButtons += `<a class="btn btn-secondary btn-sm" href="${relUrl}" target="_blank" rel="noopener">↓ ${dlText}</a>`;
     }
 
     $("#modalBody").innerHTML = `
