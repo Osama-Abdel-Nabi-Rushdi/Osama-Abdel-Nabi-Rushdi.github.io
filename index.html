@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osama Abdelnabi Rushdi — Mobile Developer (Flutter &amp; Android)</title>
+  <meta name="description" content="Portfolio of Osama Abdelnabi Rushdi — Mobile Developer building Flutter (Android, iOS, Windows) and Native Android (Kotlin, Jetpack Compose) applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">OR</span>
+        <span>Osama Rushdi</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects" data-i18n="navWork">Projects</a>
+        <a href="#skills" data-i18n="navSkills">Stack</a>
+        <a href="#experience" data-i18n="navExp">Experience</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="langToggle" class="icon-btn" type="button">العربية</button>
+        <button id="themeToggle" class="icon-btn" type="button">Light</button>
+        <a class="btn btn-primary btn-sm" href="Osama_Abdelnabi_Rushdi_CV_ATS.pdf" target="_blank" data-i18n="navCv">Resume PDF</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="avail-line">
+            <span class="avail-dot"></span>
+            <span data-i18n="statusPill">Open to Mobile Roles • Riyadh, KSA</span>
+          </div>
+          <h1 data-i18n="heroTitle">Osama Abdelnabi Rushdi</h1>
+          <div class="hero-role" data-i18n="heroRole">Mobile Application Developer — Flutter &amp; Native Android</div>
+          <p class="hero-lead" data-i18n="heroLead">
+            I build production mobile and desktop software using Flutter and Kotlin (Jetpack Compose &amp; XML). My work focuses on offline-first ERP/POS systems, on-demand service &amp; home-care apps, e-commerce suites, and clean, testable architectures.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#projects" data-i18n="ctaWork">View Projects</a>
+            <a class="btn btn-secondary" href="Osama_Abdelnabi_Rushdi_CV_ATS.pdf" target="_blank" data-i18n="ctaCv">Download CV (PDF)</a>
+            <a class="btn btn-secondary" href="https://github.com/Osama-Abdel-Nabi-Rushdi" target="_blank" rel="noopener" data-i18n="ctaGithub">GitHub ↗</a>
+          </div>
+          <div class="hero-meta">
+            <span data-i18n="metaLoc">Riyadh, Saudi Arabia</span>
+            <span data-i18n="metaEdu">B.Sc. Computer Science (Very Good)</span>
+            <span data-i18n="metaLang">Arabic (Native) • English (Good)</span>
+          </div>
+        </div>
+
+        <aside class="hero-aside">
+          <div class="aside-label" data-i18n="cardTag">Selected Numbers</div>
+          <div class="stat-list">
+            <div class="stat-item">
+              <div class="stat-val">581</div>
+              <div class="stat-lbl" data-i18n="m1Lbl">Automated tests in Bay3ah ERP</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val">74</div>
+              <div class="stat-lbl" data-i18n="m2Lbl">Automated test files (Enaya + Maint.)</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val">68/68</div>
+              <div class="stat-lbl" data-i18n="m3Lbl">Passing Jest specs in SolarVision</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-val">8+</div>
+              <div class="stat-lbl" data-i18n="m4Lbl">Production &amp; enterprise systems</div>
+            </div>
+          </div>
+          <div class="aside-note">
+            <strong data-i18n="spotlightTitle">Current Focus</strong>
+            <span data-i18n="spotlightSub">Developing Flutter service platforms at Al-Alamia Co. (Riyadh) and maintaining Bay3ah ERP (v1.0.21, SQLite WAL + POS).</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title" data-i18n="workTitle">Projects</h2>
+            <p class="sec-sub" data-i18n="workSub">Production applications, company systems, open-source contributions, and engineering builds.</p>
+          </div>
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all" data-i18n="fAll">All</button>
+            <button class="filter-btn" data-filter="production" data-i18n="fProd">Production</button>
+            <button class="filter-btn" data-filter="flutter" data-i18n="fFlutter">Flutter</button>
+            <button class="filter-btn" data-filter="android" data-i18n="fAndroid">Android</button>
+          </div>
+        </div>
+        <div id="projectsGrid" class="projects-grid"></div>
+
+        <div class="other-wrap">
+          <h3 data-i18n="otherTitle">Additional Integrations &amp; Foundational Builds</h3>
+          <div id="otherGrid" class="other-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title" data-i18n="skillsTitle">Technical Stack</h2>
+            <p class="sec-sub" data-i18n="skillsSub">Core technologies and architectural patterns used in day-to-day development.</p>
+          </div>
+        </div>
+        <div id="skillsGrid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <h2 class="sec-title" data-i18n="expTitle">Experience &amp; Education</h2>
+            <p class="sec-sub" data-i18n="expSub">Work history, open-source contributions, and academic background.</p>
+          </div>
+        </div>
+        <div id="expGrid" class="exp-list-wrap"></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <h2 data-i18n="contactTitle">Get in Touch</h2>
+            <p data-i18n="contactSub">Based in Riyadh, Saudi Arabia. Available for Flutter and Native Android roles.</p>
+          </div>
+          <div class="contact-actions">
+            <button id="copyEmailBtn" class="btn btn-primary" type="button" data-i18n="btnCopyEmail">Copy Email</button>
+            <a class="btn btn-secondary" href="https://wa.me/966570108550" target="_blank" rel="noopener" data-i18n="btnWhatsapp">WhatsApp (KSA)</a>
+            <a class="btn btn-secondary" href="https://github.com/Osama-Abdel-Nabi-Rushdi" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span data-i18n="footerCopy">© 2026 Osama Abdelnabi Rushdi</span>
+      <div class="footer-links">
+        <a href="mailto:osamaabdelnabi242@gmail.com">osamaabdelnabi242@gmail.com</a>
+        <a href="tel:+966570108550">+966 57 010 8550</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="projectModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <h3 id="modalTitle">Project</h3>
+          <p id="modalSubtitle"></p>
+        </div>
+        <button id="modalClose" class="modal-close" type="button" aria-label="Close">×</button>
+      </div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
