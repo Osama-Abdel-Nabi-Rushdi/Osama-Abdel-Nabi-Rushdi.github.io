@@ -5,11 +5,11 @@ const I18N = {
     navExp: "Experience",
     navContact: "Contact",
     navCv: "Resume PDF",
-    statusPill: "Open to Mobile & Full-Stack Roles • Riyadh, KSA",
+    statusPill: "Open to Mobile Roles • Riyadh, KSA",
     heroTitle: "Osama Abdelnabi Rushdi",
-    heroRole: "Mobile & Full-Stack Software Engineer — Flutter, Android & Node.js/Odoo",
+    heroRole: "Mobile Application Developer — Flutter & Native Android",
     heroLead:
-      "I build production mobile, desktop, and backend systems using Flutter, Kotlin (Jetpack Compose & XML), Node.js/Express, and Odoo ERP. My work spans offline-first retail ERP/POS, multi-app maintenance ecosystems, hospital & Odoo 19 platforms, and IoT analytics dashboards.",
+      "I build production mobile and desktop software using Flutter and Kotlin (Jetpack Compose & XML), with hands-on API integration for Odoo 19 ERP, Firebase Cloud Functions v2, and supporting Node.js services. My focus is offline-first ERP/POS, multi-app service ecosystems, healthcare apps, and clean, testable architectures.",
     ctaWork: "View Projects",
     ctaCv: "Download CV (PDF)",
     ctaGithub: "GitHub ↗",
@@ -61,11 +61,11 @@ const I18N = {
     navExp: "الخبرات",
     navContact: "تواصل",
     navCv: "السيرة الذاتية PDF",
-    statusPill: "متاح لفرص تطوير الموبايل والأنظمة • الرياض، السعودية",
+    statusPill: "متاح لفرص تطوير الموبايل • الرياض، السعودية",
     heroTitle: "أسامة عبد النبي رشدي",
-    heroRole: "مهندس برمجيات موبايل وأنظمة متكاملة — Flutter و Android و Node.js/Odoo",
+    heroRole: "مطور تطبيقات موبايل — Flutter و Android الأصلي",
     heroLead:
-      "أطوّر تطبيقات موبايل وسطح مكتب وخدمات خلفية للإنتاج باستخدام Flutter و Kotlin (Jetpack Compose و XML) و Node.js/Express و Odoo ERP. تشمل أعمالي أنظمة ERP/POS بدون إنترنت، منظومات الصيانة متعددة التطبيقات، منصات المستشفيات، ولوحات تحكم IoT.",
+      "أطوّر تطبيقات موبايل وسطح مكتب للإنتاج باستخدام Flutter و Kotlin (Jetpack Compose و XML)، مع خبرة عملية في ربط التطبيقات مع Odoo 19 ERP و Firebase Cloud Functions v2 وخدمات Node.js المساندة. يتركز عملي على أنظمة ERP/POS بدون إنترنت، تطبيقات الصيانة والرعاية الصحية، والمعماريات النظيفة.",
     ctaWork: "تصفح المشاريع",
     ctaCv: "تحميل السيرة الذاتية (PDF)",
     ctaGithub: "GitHub ↗",
@@ -636,8 +636,8 @@ const SKILLS = [
     items: ["Kotlin", "Java", "Jetpack Compose (Material 3)", "XML & DataBinding", "Navigation & SafeArgs", "Coroutines & LiveData", "Foreground Services", "Broadcast Receivers & WorkManager"],
   },
   {
-    title: { en: "Backend, Odoo ERP & Testing", ar: "الخادم و Odoo ERP والاختبارات" },
-    items: ["Node.js & Express 5", "MongoDB & Zod", "Argon2 & JWT Rotation", "Cloud Functions v2", "Odoo 19 (Python, OWL, QWeb)", "Swagger / OpenAPI", "Jest + Supertest (68/68)", "Flutter Tests (581+ / 44 / 30)"],
+    title: { en: "API Integration, Supporting Backend & Testing", ar: "الربط البرمجي والخدمات المساندة والاختبارات" },
+    items: ["REST/JSON (Dio, Retrofit, Ktor)", "Odoo 19 Integration (REST, OWL, QWeb)", "Cloud Functions v2", "Node.js / Express 5 (Supporting APIs)", "MongoDB & Zod", "Swagger / OpenAPI", "Jest + Supertest (68/68)", "Flutter Tests (581+ / 44 / 30)"],
   },
   {
     title: { en: "Databases, Cloud & Integrations", ar: "قواعد البيانات والسحابة والتكامل" },
@@ -647,7 +647,7 @@ const SKILLS = [
 
 const EXPERIENCE = [
   {
-    role: { en: "Software Engineer (Flutter & Full-Stack Systems)", ar: "مهندس برمجيات (Flutter والأنظمة المتكاملة)" },
+    role: { en: "Mobile Application Developer (Flutter & API Integration)", ar: "مطور تطبيقات موبايل (Flutter والتكامل البرمجي)" },
     org: { en: "Alalameya (International For Modern Industries Company) — Riyadh, KSA", ar: "شركة العالمية للصناعات الحديثة — الرياض، السعودية" },
     date: { en: "Sep 2025 – Present", ar: "سبتمبر 2025 – الآن" },
     bullets: {
